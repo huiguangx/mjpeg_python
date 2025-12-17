@@ -1,0 +1,11 @@
+# Web 框架
+aiohttp>=3.9.1
+aiohttp-cors>=0.7.0
+
+# 图像处理
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# 开发工具
+aiohttp-devtools>=1.1.0
